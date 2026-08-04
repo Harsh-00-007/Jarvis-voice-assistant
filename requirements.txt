@@ -1,1 +1,8 @@
-
+SpeechRecognition
+openai
+numpy
+pyttsx3
+wikipedia
+pywhatkit
+requests
+PyAudio
